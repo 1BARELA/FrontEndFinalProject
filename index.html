@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilmIt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- hederi -->
+    <header id="header">
+        <nav class="container">
+            <div class="navbar">
+                <!-- logo da saitis saxeli -->
+                <div class="logo">
+                    <img src="logo.png" alt="">
+                    <span class="logo-text">FilmIt</span>
+                </div>
+
+                <!-- navigaciis veli -->
+                <ul class="nav-menu desktop-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#movies">Movies</a></li>
+                    <li><a href="#trending">Trending</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+
+                <!-- sami xazi burger meniustvi aqedan 2 daixreba 45 gradusit da 1 gaqreba -->
+                <button class="burger-menu" id="burgerMenu" aria-label="Toggle menu">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+
+            </div>
+
+            <!-- mobiluristvis burger menius komponentebi -->
+            <ul class="nav-menu mobile-menu" id="mobileMenu">
+                <li><a href="#home" class="mobile-link">Home</a></li>
+                <li><a href="#movies" class="mobile-link">Movies</a></li>
+                <li><a href="#trending" class="mobile-link">Trending</a></li>
+                <li><a href="#about" class="mobile-link">About</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+        <!-- searchis zona da mokle agwera -->
+        <section id="home" class="hero-section">
+
+            <div class="container">
+
+                <article class="hero-content">
+                    <h1 class="hero-title">Discover Your Next Favorite Movie</h1>
+                    <p class="hero-description">
+                        FilmIt lets you explore thousands of movies, read reviews, and find what to watch tonight
+                    </p>
+                    
+                    <!-- search bar -->
+                     <div class="search-container">
+                        <input
+                            type="text"
+                            placeholder="Search for movies..."
+                            class="search-input"
+                        />
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- trendebis seqcia -->
+        <section id="trending" class="trending-section">
+
+            <div class="container">
+                <h2 class="section-title">Trending</h2>
+
+
+                <div class="movies-grid" id="trendingGrid">
+                    <!-- filmebi chaitvirteba aq -->
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- popularuli filmebis seqcia -->
+        <section id="movies" class="movies-section">
+
+            <div class="container">
+
+                <h2 class="section-title">Popular Movies</h2>
+
+                <div class="movies-grid" id="moviesGrid">
+                    <!-- filmebi chaitvirteba aq -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- about seqia -->
+        <section id="about" class="about-section">       
+            <article class="about-content">
+                <h2 class="section-title">About FilmIt</h2>
+                <p class="about-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus consectetur ducimus asperiores porro modi veritatis fuga at. Excepturi eos maiores ratione dolores earum alias eum est explicabo cum, sint voluptatibus!
+                </p>
+                <p class="about-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis soluta praesentium, quibusdam officiis totam similique maxime libero tempora minus, quos ipsum hic itaque dolores, quisquam voluptate quasi accusantium recusandae impedit?
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- footer seqcia-->
+        <footer class="footer">
+            <div class="footer-logo">
+                <img src="logo.png" alt="">
+                <span>FilmIt</span>
+            </div>
+            <p class="footer-text">Final project for my frontend class</p>
+            <p>This project is for educational purposes only.</p>
+            <p>Made by <strong>Luka Bareladze</strong></p>      
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
